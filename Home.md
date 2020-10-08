@@ -10,4 +10,8 @@ I want to make user GUI pages for a File Manager, upload feature, and for gettin
 
 I will first fully document all the features in the Wiki, a long with examples of how to use it, before I start coding it, so this takes time, and this project is a work in progress.
 
+I am planing on writing a Qt C++ / QML for a Mobil and Desktop Application and a PHP or maybe WebAssembly instead for Web Browser Access.
+
+The concept of Document-Manager is to Manage Documents, and I will use a normal File Manager to accomplish this, my goal is to first make an Application that can manage the content, then add features like Audio and Video Encoding, and converting Docx files from Open Office Writer, or MS Word, and convert them to web pages based on their H-Tags, and make PDF files, and other formats you may want, and provide links to them for public or private viewing.
+
 
