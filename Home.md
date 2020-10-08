@@ -24,3 +24,6 @@ I want to have full access to my Documents, and VirtualMin gives me that, but it
 
 I like the idea of a Qt Cross-Platform Mobil or Desktop Application over a Web-Based solution, for many reasons, I would even like to have VirtualMin as this same kind of Application, and it goes with the CMS I am working on called WeBook https://github.com/Light-Wizzard/WeBook, and this files that gap for me, I can write this application, and add features to access my VirtualMin account using an API.
 
+If you have a lot of Documents that you manage, and if you manage files for a lot of different domains, and some use the same documents, so you have to update them in many locations, then this application is designed to help make it easier, by giving you a File Manager with the extra features to make this easy to use, and Web pages are not always the easiest way to move files around, in fact its not all that great if you ask me, if you had the choice between using your File Manager or Explore, or a Web Based File Manager or Explorer, which would you choose? The Native Application would be my choice.
+
+
